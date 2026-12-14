@@ -7,6 +7,8 @@ public class AdditionOfNumbers {
 		int sum=0;
 		sum=a+b;
 		System.out.println(sum);
+		int sub=b-a;
+		System.out.println(sub);
 	}
 
 }
