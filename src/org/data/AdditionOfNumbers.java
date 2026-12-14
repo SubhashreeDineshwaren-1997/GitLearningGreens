@@ -7,8 +7,13 @@ public class AdditionOfNumbers {
 		int sum=0;
 		sum=a+b;
 		System.out.println(sum);
-		int sub=b-a;
-		System.out.println(sub);
+	
+		//Subtraction Operation
+		int c=50;
+		int d=40;
+		int sub=c-d;
+		int sub1=b-a;
+		System.out.println(sub1);
 	}
 
 }
